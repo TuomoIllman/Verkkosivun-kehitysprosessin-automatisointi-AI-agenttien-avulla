@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="fi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kahvila Testi - Viihtyisä kohtaamispaikka</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <nav>
+            <div class="logo">Kahvila Testi</div>
+            <ul>
+                <li><a href="#koti">Koti</a></li>
+                <li><a href="#tuotteet">Tuotteet</a></li>
+                <li><a href="#meista">Meistä</a></li>
+                <li><a href="#yhteystiedot">Yhteystiedot</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <section id="koti" class="hero">
+        <div class="hero-content">
+            <h1>Tervetuloa Kahvila Testiin</h1>
+            <p>Tuoretta kahvia ja vastaleivottuja herkkuja joka päivä.</p>
+            <a href="#tuotteet" class="btn">Tutustu valikoimaan</a>
+        </div>
+    </section>
+
+    <section id="tuotteet">
+        <h2>Suosituimmat tuotteemme</h2>
+        <div class="menu-grid">
+            <div class="menu-item">
+                <h3>Erikoiskahvit</h3>
+                <p>Latte, Cappuccino, Flat White.</p>
+            </div>
+            <div class="menu-item">
+                <h3>Leivonnaiset</h3>
+                <p>Korvapuustit, Croissantit, Kakut.</p>
+            </div>
+            <div class="menu-item">
+                <h3>Lounas</h3>
+                <p>Tuoreet salaatit ja lämpimät keitot.</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="meista">
+        <h2>Tarinamme</h2>
+        <p>Kahvila Testi syntyi rakkaudesta hyvään kahviin ja rentoon tunnelmaan. Sijaitsemme kaupungin sydämessä.</p>
+    </section>
+
+    <section id="yhteystiedot">
+        <h2>Ota yhteyttä</h2>
+        <form id="contactForm">
+            <input type="text" placeholder="Nimesi" required>
+            <input type="email" placeholder="Sähköpostisi" required>
+            <textarea placeholder="Viestisi"></textarea>
+            <button type="submit">Lähetä</button>
+        </form>
+    </section>
+
+    <footer>
+        <p>&copy; 2023 Kahvila Testi. Kaikki oikeudet pidätetään.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
